@@ -35,7 +35,13 @@ https://github.com/A-Division-2018-2019/Team-5/wiki/_new
 4.Dispensing machine|Vaccum mechanism|Coil mechanism||Push and Pull mechanism|  -Nil-  | 
 
 ### DESIGN IDEA 1
+https://github.com/A-Division-2018-2019/Team-5/issues/3#issue-387394677
 
+### DESIGN IDEA 2
+
+### DESIGN IDEA 3
+
+### DESIGN IDEA 4
 
 
 
