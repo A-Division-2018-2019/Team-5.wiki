@@ -20,6 +20,8 @@
 - ❖❖Medicines should be filled regularly.
 
 **Design Idea 3**
+![](https://user-images.githubusercontent.com/42415823/49461908-d61f1700-f81a-11e8-8c8d-f79af7259d8b.png)
+
 
 - ❖❖The picker has been programmed with 5 to 6 tablet names.
 - ❖❖Each tablet has given a specific number which is also programmed in the machine.
