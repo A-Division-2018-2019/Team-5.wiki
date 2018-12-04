@@ -37,8 +37,9 @@ In a pharmacy store,the pharmacist performs the task of fetching the medicines f
 5.Machine should not occupy much space. 
 
 ## Pair wise Comparision chart
-|--------------|-------------|-----------|-------------|----------|-----------|-------|
+
 |Goals         |Affordability|Accuracy   |User friendly|Efficiency|Space saver|Score  |
+|--------------|-------------|-----------|-------------|----------|-----------|-------|
 |Affordability |         *   |     1	 |        1    |        1 |	 1    |	   4  |
 |Accuracy      |         0   |     *	 |        0    |        1 |      0    |	   1  |
 |User friendly |	 0   |     1	 |        *    |        1 |      0    |	   2  |
