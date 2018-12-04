@@ -107,6 +107,11 @@
 |---| Affordability |             5 | The machine is quite costly so it Is harder for someone to buy and use the machine.  |
 |---| Efficiency |              6 | This machine is quite efficient and performs its function quite well. |
 |---| Space requirement |             2 | Due to its high occupation capacity it is quite big so it requires some big area to keep the machine. |
+ 
+ ##Subsystem## 
+![screenshot 14](https://user-images.githubusercontent.com/43856326/49466089-2dc28000-f825-11e8-80e5-16a48c15d1a6.png)
 
-                   F1                                      F2                                                  F3
+
+##Sub function##
+![screenshot 13](https://user-images.githubusercontent.com/43856326/49466107-3adf6f00-f825-11e8-992d-8734321d39ad.png)
 
