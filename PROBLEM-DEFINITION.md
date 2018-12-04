@@ -45,4 +45,24 @@ In a pharmacy store,the pharmacist performs the task of fetching the medicines f
 |User friendly |	 0   |     1	 |        *    |        1 |      0    |	   2  |
 |Efficiency    |         1   |     1	 |        1    |        * |      0    |    3  |
 |Space 	       |         1   |     0	 |        1    |        0 |      *    |	   2  |
+
+#Definition 1.1
+Design a pharmacy management machine (pharmacy dispenser) which will work efficiently , Accurately , should occupy less Space.  should be affordable  and User friendly  for the pharmacist.
+
+##Problem Definition 1.2
+#Identification Constraints
+Maintainance cost should not exceed more then 200 INR per week
+Machine dimension should be versatile in any environment.
+The cost of the machine should not exceed 6000 INR.
+#Definition
+Design a pharmacy management machine (pharmacy dispenser) which will work efficiently , accurately , should occupy less space.  should be affordable(should not exceed 6000 INR) and user friendly  for the pharmacist . Maintainance cost should not exceed  more than 200INR per week. Dimension of the machine should be versatile in any environment.
+
+##Problem definition 1.3
+#Identification of function 
+Dispensing of medicine. 
+Returning the initial state after dispensing.
+Taking input from the keypad.
+
+#Defination 1.3 
+Design a pharmacy management machine (pharmacy dispenser) which will work efficiently , Accurately , should occupy less Space, should be affordable  and User friendly  for the pharmacist. Maintainance cost should not exceed  more than 200 INR per month . Dimension of the machine should be versatile in any environment .It should be able to dispense the medicine.
  
