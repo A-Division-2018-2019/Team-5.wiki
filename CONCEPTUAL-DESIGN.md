@@ -1,4 +1,6 @@
 ## USECASE DIAGRAMhttps://github.com/A-Division-2018-2019/Team-5/wiki/_new
+
+
 https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
 
 ## FUNCTIONAL STRUCTURE:
@@ -18,16 +20,7 @@ https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
 |-----------------------|---------------------------|
 |1.Power source(energy)	|1.Runs the machine(energy) |
 |2.cash(material)	|2.medicine(material)       |
-|3.Digital input(data)	|3.display information(data)|
+|3.Digital input(data)	|3.-Nil-(data)              |
 
-## BLACKBOX
-https://github.com/A-Division-2018-2019/Team-5/issues/2#issue-387378452
 
-## MORPHOLOGICAL CHART
-|Function	           |Mean1	     |Mean2	        |Mean3	           |Mean4          |
-|--------------------------|----------------|-------------------|------------------|---------------|
-|1.power source            |Electricity     |Battery            |Solar cell        |-Nil-          |
-|2.Design input	           | Touch screen   |Keypad	        |Voice	           |Barcode scanner|
-|3.Payment	           |Digital Wallets |Credit card readers|Bank note acceptor|manual         |
-|4.Dispensing of medicine  |Vaccum mechanism|Coil mechanism	|Push and pull	   |-Nil-          |
-	
+
