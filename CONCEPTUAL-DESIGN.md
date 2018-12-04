@@ -1,9 +1,6 @@
 ## USECASE DIAGRAM
 https://github.com/A-Division-2018-2019/Team-5/wiki/_new
 
-
-https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
-
 ## FUNCTIONAL STRUCTURE:
 |USECASES  |SUBFUNCTIONS LIST                         |
 |----------|------------------------------------------|
@@ -37,6 +34,7 @@ https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
 3.System activator|Token|Digital wallets|Credit/Debit card reader|Cash  collector|
 4.Dispensing machine|Vaccum mechanism|Coil mechanism||Push and Pull mechanism|  -Nil-  | 
 
+### DESIGN IDEA 1
 
 
 
