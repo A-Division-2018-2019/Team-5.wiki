@@ -42,6 +42,7 @@ https://github.com/A-Division-2018-2019/Team-5/issues/4#issue-387395776
 ### DESIGN IDEA 3
 https://github.com/A-Division-2018-2019/Team-5/issues/5#issue-387405734
 ### DESIGN IDEA 4
+https://github.com/A-Division-2018-2019/Team-5/issues/6#issue-387407663
 
 
 
