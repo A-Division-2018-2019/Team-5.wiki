@@ -33,7 +33,9 @@ https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
 1.Power supply|Electricity|Battery|Solar cell|
-2.Des
+2.Input|TOuch screen|Keypad|voice recognition|Barcode Scanner|
+3.System activator|Token|Digital wallets|Credit/Debit card reader|Cash  collector|
+4.Dispensing machine|Vaccum mechanism|Coil mechanism||Push and Pull mechanism|  -Nil-  | 
 
 
 
