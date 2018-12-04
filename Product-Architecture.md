@@ -11,6 +11,7 @@
                 then dispensed at Dispensing slot.
 
 **Design Idea 2**
+![](https://user-images.githubusercontent.com/42415823/49460646-dbc72d80-f817-11e8-901b-1aed212228e7.jpeg)
 
 - ❖❖Consists 4 motors for 4 different medicines,
 - ❖❖Motor moves the spring forward to dispense.
