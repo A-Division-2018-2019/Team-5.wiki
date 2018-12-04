@@ -27,7 +27,7 @@ https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
 ![](https://user-images.githubusercontent.com/42415823/49457971-e252a680-f811-11e8-8c66-7e1e4d2fee65.png)
 
 ### Design Idea 1
-
+https://github.com/A-Division-2018-2019/Team-5/issues/3#issue-387394677
 ❖motor which is attached to moving assembly.
 ❖Moving assembly consist of a spring.
 ❖ Rotating arm hits the medicine packet and pushes the medicine packet of 10 which is                           
