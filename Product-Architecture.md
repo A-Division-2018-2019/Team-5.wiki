@@ -3,6 +3,7 @@
 **CONCEPTUAL DESIGN**
 
 **Design Idea 1**
+![image](https://user-images.githubusercontent.com/43856326/49465640-1931b800-f824-11e8-8b21-f211a8fa0781.png)
 
 - ❖❖motor which is attached to moving assembly.
 - ❖❖Moving assembly consist of a spring.
