@@ -1,4 +1,5 @@
-## USECASE DIAGRAMhttps://github.com/A-Division-2018-2019/Team-5/wiki/_new
+## USECASE DIAGRAM
+https://github.com/A-Division-2018-2019/Team-5/wiki/_new
 
 
 https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
@@ -21,6 +22,10 @@ https://github.com/A-Division-2018-2019/Team-5/issues/1#issue-387368555
 |1.Power source(energy)	|1.Runs the machine(energy) |
 |2.cash(material)	|2.medicine(material)       |
 |3.Digital input(data)	|3.-Nil-(data)              |
+
+# Black box
+![](https://user-images.githubusercontent.com/42415823/49457971-e252a680-f811-11e8-8c66-7e1e4d2fee65.png)
+
 
 
 
