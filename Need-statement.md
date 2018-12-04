@@ -1,0 +1,1 @@
+In a pharmacy store,the pharmacist performs the task of fetching the medicines from the rack to billing section .This increases the waiting time for customers . Design a solution to help the pharmacist.
