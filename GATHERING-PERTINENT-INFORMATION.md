@@ -21,8 +21,9 @@ Design a pharmacy management machine which will work efficiently & accurately & 
 ## EXISTING SOLUTIONS 
 ### 1.PHARMACY AUTOMATION DISPENSING MACHINE :
 Automated dispensing is a pharmacy practice in which a device dispenses medications and fills prescriptions. Automated dispensing cabinets, which can potentially handle hundreds of different medications are available from a number of manufacturers.
-![Fig 1.0](https://i.vimeocdn.com/video/691253831.webp?mw=1700&mh=956&q=70)
-                        [Fig 1.0]
+![](https://www.northstatesoftware.com/MiniMax_Together_2.jpg)
+                        
+                            [Fig 1.0]
 The machine fills more prescriptions in less time, providing you the opportunity to better serve your customers. TCGRx is a leading supplier of pharmacy automation equipment, including long-term care, retail chain, retail independent.This makes pharmacy more efficient and reliable.. This pharmacy automation equipment will help you prevent medication filling errors and increase pharmacy staff efficiency. 
 
 ### Benefits 
@@ -136,9 +137,9 @@ In its fluid power applications, hydraulics is used for the generation, control,
 4.Chain socket mechanism:
      
 
-             ![](https://pbs.twimg.com/media/DhD3YL0V4AEaydV.jpg)
+             ![](http://retromini.weebly.com/uploads/4/5/8/1/45816379/6836462_orig.jpg)
                            Fig 7.3
-Image courtesy:https://pbs.twimg.com/media/DhD3YL0V4AEaydV.jpg
+Image courtesy:http://retromini.weebly.com/uploads/4/5/8/1/45816379/6836462_orig.jpg
 It is economically engineered using best quality components which are procured from the trustworthy vendors of the industry. Owing to its long lasting service and rough and tough usage, these Roller Chain Sprockets are extensively used in various industries.
 
 
