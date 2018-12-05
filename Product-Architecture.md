@@ -7,9 +7,7 @@
 
 - ❖❖motor which is attached to moving assembly.
 - ❖❖Moving assembly consist of a spring.
-- ❖❖ Rotating arm hits the medicine packet and pushes the medicine packet of 10 which is
-
-                then dispensed at Dispensing slot.
+- ❖❖ Rotating arm hits the medicine packet and pushes the medicine packet of 10 which is then dispensed at Dispensing slot.
 
 **Design Idea 2**
 ![](https://user-images.githubusercontent.com/42415823/49460646-dbc72d80-f817-11e8-901b-1aed212228e7.jpeg)
@@ -114,4 +112,53 @@
 
 ##Sub function##
 ![screenshot 13](https://user-images.githubusercontent.com/43856326/49466107-3adf6f00-f825-11e8-992d-8734321d39ad.png)
+
+
+
+|        Interaction |                F2 |                  F3 |
+| --- | --- | --- |
+|              Data |                 ✖ |                  ✔ |
+|           Material |                ✖ |          ✔ |
+|               Energy |                ✖ |                    ✔ |
+
+
+
+
+
+|        Interaction |                F2 |                  F3 |
+| --- | --- | --- |
+|              Data |                   ✖ |                    ✖ |
+|           Material |                  ✔ |                   ✔ |
+|               Energy |                  ✖ |                   ✖ |
+
+
+
+|        Interaction |                F2 |                  F3 |
+| --- | --- | --- |
+|              Data |                 ✖ |                    ✖ |
+|           Material |                  ✖ |                     ✖ |
+|               Energy |                  ✖ |                     ✖ |
+
+
+
+| Sub function | Interaction |  Justification |
+| --- | --- | --- |
+|  F1->F2 | Data | No data is transfered |
+|   | Material | No material exchange is required |
+|   | Energy | There is no transfer |
+| F1->F3 | Data | Data of activating dispensing mechanism is carried out |
+|   | Material | No material transfer take place |
+|   | Energy | There is no flow of energy |
+| F2->F1 | Data | No data flow |
+|   | Material | No material flow |
+|   | Energy | No Energy transfer |
+| F2->F3 | Data | No data flow |
+|   | Material | There is material flow as the medicine stored further under go the dispensing after the activation of dispensing mechanism |
+|   | Energy | No energy flow |
+| F3->F1 | Data | No Data flow |
+|   | Material | No material flow |
+|   | Energy | No energy flow |
+| F3->F2 | Data | No data flow |
+|   | Material | No material flow |
+|   | Energy | No energy flow |
 
