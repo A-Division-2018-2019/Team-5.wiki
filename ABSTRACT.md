@@ -1,0 +1,1 @@
+A pharmacy management machine which will work efficiently,accurately is affordable(does not exceed 6000 INR) and user friendly. Maintainance cost does not exceed more than 200INR. per month. Dimension of the machine is 35*40cm.4 motors are installed to rotate the coil.As the medicine falls IR sensors are used to detect the medicine and stop the medicine.
